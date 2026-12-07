@@ -1,0 +1,17 @@
+{
+  "name": "relay-websocket-chat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "vite build frontend",
+    "start": "node backend/server.mjs",
+    "test": "node --test backend/server.test.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
